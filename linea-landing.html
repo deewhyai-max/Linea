@@ -1,0 +1,116 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cv:#EDE7DD;--sf:#F7F4EE;--ink:#2A2824;--mu:#847D71;--ac:#B5634A;--dk:#1C1A17;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:#1a1a1a;font-family:'Instrument Sans',sans-serif;color:var(--ink)}
+a{text-decoration:none;color:inherit}
+.wrap{padding:8px 12px 40px;display:flex;justify-content:center}
+.outer{overflow:hidden;border-radius:14px;box-shadow:0 20px 60px #0009}
+.f{container-type:inline-size;transform-origin:top left;background:var(--cv);width:1440px}
+.serif{font-family:'Young Serif',serif;font-weight:400}
+nav{display:flex;align-items:center;justify-content:space-between;padding:30px 64px;background:var(--cv)}
+.logo{display:flex;align-items:center;gap:10px;font:400 25px 'Young Serif',serif;letter-spacing:.01em;white-space:nowrap}
+.logo svg{width:22px;height:22px;color:var(--ac)}
+.links{display:flex;gap:32px;align-items:center;font-size:14px;color:var(--mu)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font:600 13px 'Instrument Sans',sans-serif;cursor:pointer;letter-spacing:.03em;text-transform:uppercase}
+.btn.p{background:var(--ink);color:var(--cv)}.btn.a{background:var(--ac);color:var(--cv)}.btn.o{border:1px solid var(--ink)}
+.hero{position:relative;background:var(--dk);min-height:700px;display:flex;flex-direction:column;justify-content:flex-end;padding:64px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:radial-gradient(ellipse at 75% 25%,#3a2a2033,transparent 60%)}
+.hnav{position:relative;display:flex;justify-content:space-between;align-items:center;margin-bottom:auto}
+.hnav .logo{color:var(--cv)}.hnav .links{color:#EDE7DDBB}.hnav .btn.o{border-color:#EDE7DD66;color:var(--cv)}
+.hcopy{position:relative;color:var(--cv);max-width:720px}
+.eye{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ac);margin-bottom:20px}
+h1{margin:0;font:400 80px/1.08 'Young Serif',serif}
+.sub{font-size:16px;line-height:1.6;color:#EDE7DDCC;max-width:460px;margin:24px 0 32px}
+.sec{padding:88px 64px;background:var(--sf)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px}
+h2{margin:0;font:400 42px 'Young Serif',serif}
+.pgrid{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:4px}
+.proj{background:var(--cv);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.proj.big{grid-row:span 2}
+.tag{position:absolute;left:18px;top:18px;background:var(--ink);color:var(--cv);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px}
+.pname{position:absolute;left:18px;bottom:18px;color:var(--ink);font:400 20px 'Young Serif',serif}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.steps i{display:block;font:400 54px 'Young Serif',serif;color:var(--ac);font-style:normal;margin-bottom:14px}
+.steps b{display:block;font-size:17px;margin-bottom:6px;font-weight:600}.steps p{margin:0;color:var(--mu);font-size:14px;line-height:1.55}
+.quote{max-width:720px;margin:0 auto;text-align:center}
+.quote p{font:400 30px/1.4 'Young Serif',serif;margin:0 0 20px}
+.quote span{font-size:13px;letter-spacing:.06em;color:var(--mu);text-transform:uppercase}
+.cta{background:var(--ac);padding:76px 64px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+.cta h2{color:var(--cv)}.cta p{margin:10px 0 0;font-size:14px;color:#EDE7DDDD}
+.foot{background:var(--dk);color:var(--cv);padding:56px 64px 34px}
+.foot .row{display:flex;justify-content:space-between;gap:44px;margin-bottom:40px}
+.foot .cols{display:flex;gap:60px;font-size:13px;color:#EDE7DDAA}
+.foot .cols div{display:flex;flex-direction:column;gap:10px}.foot .cols b{color:var(--cv);font-weight:500}
+@container (max-width:760px){
+ nav{padding:16px 16px}.links .hide{display:none}.logo{font-size:17px}.links .btn{padding:0 16px;font-size:11px}
+ .hero{padding:20px 20px 40px;min-height:560px}h1{font-size:42px}.sub{font-size:15px}
+ .sec{padding:52px 20px}.head{flex-direction:column;align-items:flex-start;margin-bottom:26px}h2{font-size:28px}
+ .pgrid{grid-template-columns:1fr;grid-template-rows:none}.proj{height:220px}.proj.big{grid-row:auto;height:260px}
+ .steps{grid-template-columns:1fr;gap:28px}.quote p{font-size:22px}
+ .cta{flex-direction:column;align-items:flex-start;padding:44px 20px}
+ .foot{padding:44px 20px 26px}.foot .row{flex-direction:column}.foot .cols{gap:32px}
+}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="mk" viewBox="0 0 40 40"><path d="M6 34 V12 H34 V34" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 34 V20 H26 V34" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+<symbol id="chair" viewBox="0 0 160 200"><path d="M20 90 V180 Q20 190 30 190 H130 Q140 190 140 180 V90" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 90 Q20 20 80 20 Q140 20 140 90" fill="none" stroke="currentColor" stroke-width="5"/><line x1="20" y1="140" x2="140" y2="140" stroke="currentColor" stroke-width="5"/></symbol>
+<symbol id="lamp" viewBox="0 0 100 200"><path d="M35 20 L65 20 L85 68 L15 68 Z" fill="none" stroke="currentColor" stroke-width="5"/><line x1="50" y1="68" x2="50" y2="172" stroke="currentColor" stroke-width="5"/><line x1="20" y1="172" x2="80" y2="172" stroke="currentColor" stroke-width="5"/></symbol>
+<symbol id="sofa" viewBox="0 0 220 140"><path d="M20 60 V120 H200 V60" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 60 Q20 30 50 30 H170 Q200 30 200 60" fill="none" stroke="currentColor" stroke-width="5"/><line x1="70" y1="35" x2="70" y2="120" stroke="currentColor" stroke-width="4"/><line x1="150" y1="35" x2="150" y2="120" stroke="currentColor" stroke-width="4"/></symbol>
+<symbol id="plant" viewBox="0 0 100 160"><path d="M35 160 L40 100 H60 L65 160 Z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M50 100 C30 80 20 50 30 20 C50 30 55 60 50 100 Z" fill="currentColor"/><path d="M50 100 C70 85 85 60 80 30 C60 45 52 70 50 100 Z" fill="currentColor"/></symbol>
+<symbol id="window" viewBox="0 0 160 200"><rect x="10" y="10" width="140" height="180" fill="none" stroke="currentColor" stroke-width="5"/><line x1="80" y1="10" x2="80" y2="190" stroke="currentColor" stroke-width="4"/><line x1="10" y1="100" x2="150" y2="100" stroke="currentColor" stroke-width="4"/></symbol>
+</svg>
+<div class="wrap" id="wrap"><div class="outer" id="outer"><div class="f" id="frame">
+
+<div class="hero">
+ <div class="bg"></div>
+ <div class="hnav">
+  <a class="logo" href="#"><svg><use href="#mk"/></svg>Linea Studio</a>
+  <div class="links"><a class="hide" href="#">Projects</a><a class="hide" href="#">Process</a><a class="hide" href="#">Contact</a><a class="btn o" href="#">Book a consultation</a></div>
+ </div>
+ <div class="hcopy">
+  <div class="eye">Residential &amp; Commercial Interiors</div>
+  <h1>Spaces that feel considered, not decorated.</h1>
+  <p class="sub">Full-service interior design, from concept to the last cushion. [Your one-line pitch.]</p>
+  <a class="btn a" href="#">Book a consultation</a>
+ </div>
+</div>
+
+<div class="sec">
+ <div class="head"><div><div class="eye">Recent work</div><h2>Selected projects</h2></div><a class="btn o" href="#">View all</a></div>
+ <div class="pgrid">
+  <div class="proj big" style="background:var(--dk);color:var(--ac)"><span class="tag">Residential</span><svg style="width:35%;height:50%"><use href="#sofa"/></svg><span class="pname" style="color:var(--cv)">[The Elm House]</span></div>
+  <div class="proj" style="background:var(--ac);color:var(--cv)"><span class="tag" style="background:var(--cv);color:var(--ink)">Commercial</span><svg style="width:30%;height:50%"><use href="#lamp"/></svg><span class="pname" style="color:var(--cv)">[Studio 12 Office]</span></div>
+  <div class="proj" style="background:#C7C1B4;color:var(--ink)"><span class="tag">Residential</span><svg style="width:35%;height:50%"><use href="#chair"/></svg><span class="pname">[Birch Apartment]</span></div>
+ </div>
+</div>
+
+<div class="sec" style="background:var(--dk);color:var(--cv)">
+ <div class="head"><div><div class="eye">How we work</div><h2 style="color:var(--cv)">A considered process</h2></div></div>
+ <div class="steps">
+  <div><i>01</i><b>Discover</b><p style="color:#EDE7DDAA">[Short description of the first meeting and brief.]</p></div>
+  <div><i>02</i><b>Design</b><p style="color:#EDE7DDAA">[Short description of concept and material selection.]</p></div>
+  <div><i>03</i><b>Deliver</b><p style="color:#EDE7DDAA">[Short description of install and styling day.]</p></div>
+ </div>
+</div>
+
+<div class="sec"><div class="quote"><p>"[A warm one-sentence review about working with the studio.]"</p><span>[Name], [Project name]</span></div></div>
+
+<div class="cta"><div><h2>Ready to begin?</h2><p>[One line inviting people to book a consultation.]</p></div><a class="btn p" href="#">Book a consultation</a></div>
+
+<div class="foot">
+ <div class="row"><a class="logo" href="#"><svg><use href="#mk"/></svg>Linea Studio</a>
+ <div class="cols"><div><b>Studio</b><a href="#">Projects</a><a href="#">Process</a><a href="#">Contact</a></div><div><b>Visit</b><a href="#">[Address]</a><a href="#">Hours</a></div><div><b>Follow</b><a href="#">Instagram</a><a href="#">Pinterest</a></div></div></div>
+ <small style="color:#EDE7DD88">© 2026 Linea Studio. All rights reserved.</small>
+</div>
+
+</div></div></div>
+<script>
+(function(){var f=document.getElementById('frame'),o=document.getElementById('outer'),w=document.getElementById('wrap');
+var W=1440;
+function fit(){var s=Math.min(1,(w.clientWidth-24)/W);f.style.width=W+'px';f.style.transform='scale('+s+')';o.style.width=(W*s)+'px';o.style.height=(f.offsetHeight*s)+'px'}
+window.addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(f);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);fit();})();
+</script></body></html>
